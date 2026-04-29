@@ -119,7 +119,7 @@ app.use((_req, res) => {
 app.use(errorHandler);
 
 // ─── START SERVER ────────────────────────────────────────
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`\n🚀 Bondlychem API running on port ${PORT}`);
   console.log(`   Environment: ${process.env.NODE_ENV || 'development'}`);
   console.log(`   Health check: http://localhost:${PORT}/\n`);
